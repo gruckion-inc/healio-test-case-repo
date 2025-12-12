@@ -1,0 +1,31 @@
+[project]
+name = "server"
+version = "0.1.0"
+description = "FastAPI server application"
+authors = []
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn>=0.32.0",
+    "acme",
+]
+requires-python = ">=3.13"
+dynamic = ["una"]  # needed for hatch-una metadata hook to work
+
+[project.scripts]
+server = "healio_test_case_repo.server:run"
+
+[build-system]
+requires = ["hatchling", "hatch-una"]
+build-backend = "hatchling.build"
+
+[tool.hatch.metadata]
+allow-direct-references = true
+
+[tool.uv]
+dev-dependencies = []
+
+[tool.uv.sources]
+acme = { workspace = true }
+
+[tool.hatch.build.hooks.una-build]
+[tool.hatch.metadata.hooks.una-meta]
