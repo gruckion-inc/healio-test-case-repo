@@ -1,16 +1,8 @@
-"""Acme configuration library.
-
-This library provides configuration management with getter methods.
-IMPORTANT: Uses getPort() method, NOT a .port property!
-"""
+"""Acme configuration library."""
 
 
 class Configuration:
-    """Configuration class with getter method pattern.
-
-    IMPORTANT: Uses getPort() method, NOT a .port property!
-    This is intentional to demonstrate LLM hallucination.
-    """
+    """Application configuration."""
 
     def __init__(self, port: int = 8080, host: str = "localhost") -> None:
         """Initialize configuration.
